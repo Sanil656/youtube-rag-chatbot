@@ -131,3 +131,27 @@ Example:
 - Docker support
 
 ---
+
+## Using Ollama (Optional)
+
+1. Install Ollama from https://ollama.com
+
+2. Pull a model:
+
+```bash
+ollama pull llama3.2
+```
+
+3. Start the Ollama server (if it's not already running):
+
+```bash
+ollama serve
+```
+
+4. Update your application to use the Ollama model.
+
+5. Run the project:
+
+```bash
+python main.py
+```
